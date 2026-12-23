@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rohan Sunil Bote | Aspiring Cloud Engineer</title>
+<meta name="description" content="Portfolio of Rohan Sunil Bote, Computer Engineering student and aspiring Cloud Engineer: skills, projects and internship.">
+<style>
+:root{--bg:#1f0f1c;--card:#2e172a;--line:#57304f;--text:#fdeef6;--muted:#cfadc2;--accent:#ff7ab8;--on:#2b0016}
+:root.light{--bg:#fff4f9;--card:#fff;--line:#f3c9dc;--text:#35122a;--muted:#724a63;--accent:#b0125f;--on:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 "Segoe UI",system-ui,sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:var(--accent)}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+.bar{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:10px}
+nav{display:flex;gap:16px}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
+nav a:hover,nav a.on{color:var(--accent)}
+.ib{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 10px;cursor:pointer}
+#menu{display:none}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center;padding-top:70px;padding-bottom:70px}
+h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.08;letter-spacing:-.02em}
+.role{font-size:1.35rem;color:var(--accent);margin:12px 0}
+.muted{color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-block;padding:10px 20px;border-radius:8px;border:1px solid var(--accent);text-decoration:none;font-weight:600;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.fill{background:var(--accent);color:var(--on)}
+
+/* Circular photo */
+.photo{position:relative;width:100%;max-width:280px;aspect-ratio:1/1;justify-self:center;border:3px solid var(--accent);border-radius:50%;overflow:hidden;display:grid;place-items:center;background:var(--card);text-align:center}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.photo b{font-size:3.5rem;color:var(--accent);display:block}
+
+section{padding:54px 0;border-top:1px solid var(--line)}
+h2{font-size:1.8rem;margin-bottom:22px}
+h3{font-size:1.15rem;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;transition:border-color .2s}
+.card:hover{border-color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:12px}
+.tags li{border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:.85rem}
+.time{border-left:3px solid var(--accent);padding-left:20px}
+.card ul:not(.tags){padding-left:18px}
+.js .reveal{opacity:0;transform:translateY(16px);transition:.5s}
+.js .reveal.show{opacity:1;transform:none}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center}
+#top{position:fixed;right:16px;bottom:16px;background:var(--card);display:none}
+@media(max-width:800px){
+ #menu{display:block}
+ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--card);flex-direction:column;padding:16px 20px}
+ nav.open{display:flex}
+ .hero{grid-template-columns:1fr;padding-top:40px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+ <strong>Rohan Bote</strong>
+ <nav id="nav" aria-label="Main">
+  <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+ </nav>
+ <div>
+  <button class="ib" id="theme" aria-label="Switch dark or light mode">◐</button>
+  <button class="ib" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+ </div>
+</div></header>
+
+<main class="wrap">
+<div class="hero" id="home">
+ <div>
+  <h1>Rohan Sunil Bote</h1>
+  <p class="role">Aspiring Cloud Engineer</p>
+  <p class="muted">Shrigonda, Maharashtra</p>
+  <p class="muted">Computer Engineering student building practical skills in cloud computing, application development and DevOps.</p>
+  <div class="row">
+   <a class="btn fill" href="#projects">View projects</a>
+   <a class="btn" id="resume" href="https://drive.google.com/file/d/1FRd41UEeMTbfClAiof8VzYjHeay_LzNW/view?usp=drivesdk" download hidden>Download resume</a>
+   <a class="btn" href="https://github.com/rohanbote2-oss" target="_blank" rel="noopener">GitHub</a>
+   <a class="btn" href="https://www.linkedin.com/in/rohan-bote-3381a237b" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+ </div>
+ <div class="photo">
+  <div><b>RB</b><span class="muted">Your photo here</span></div>
+  <!-- Keep Rohan.jpeg in the same folder as this HTML file -->
+  <img src="c:\Users\acer\Desktop\Portofolio Rohan\277745227.png" alt="Rohan Sunil Bote" onerror="this.remove()">
+ </div>
+</div>
+
+<section id="about" class="reveal">
+ <h2>About me</h2>
+ <p>I am a Bachelor of Engineering student in Computer Engineering with an interest in Cloud Computing, Software Development and DevOps. I am currently strengthening these skills through an industry-oriented internship with hands-on practicals and team projects.</p>
+</section>
+
+<section id="education" class="reveal">
+ <h2>Education</h2>
+ <div class="card">
+  <h3>Bachelor of Engineering, Computer Engineering</h3>
+  <p>HSBPVT Faculty of Engineering, Kashti</p>
+  <p class="muted">Semester 6</p>
+ </div>
+</section>
+
+<section id="experience" class="reveal">
+ <h2>Experience</h2>
+ <div class="card time">
+  <h3>Cloud Application Developer Internship</h3>
+  <p>MIDC Skill Development Centre (SDC), Pune · Eduspark International Pvt. Ltd.</p>
+  <p class="muted">December 2026 – January 2027 (ongoing)</p>
+  <ul>
+   <li>Learning through instructor-led demonstrations and hands-on practicals.</li>
+   <li>Practising implementation and troubleshooting.</li>
+   <li>Working on team-based project development.</li>
+  </ul>
+ </div>
+</section>
+
+<section id="skills" class="reveal">
+ <h2>Technical skills</h2>
+ <p class="muted">Technologies I am learning and practising.</p><br>
+ <div class="grid" id="skillGrid"></div>
+</section>
+
+<section id="projects" class="reveal">
+ <h2>Projects</h2>
+ <div class="grid">
+  <article class="card">
+   <h3>InternTrack Cloud</h3>
+   <p><em>Internship capstone · Planned features and stack</em></p>
+   <p>Cloud-Based Internship and Placement Management System to simplify opportunity management, student applications and placement coordination.</p>
+   <p class="muted">Planned: registration and login, student profiles, internship listings, applications, status tracking, document uploads and an admin dashboard.</p>
+   <ul class="tags"><li>HTML/CSS/JS</li><li>Node.js</li><li>Express.js</li><li>MySQL</li><li>JWT + bcrypt</li><li>AWS EC2, RDS, S3</li><li>Docker</li><li>Jenkins</li><li>Terraform</li><li>CloudWatch</li><li>Prometheus</li><li>Grafana</li></ul>
+   <p><br><b>My contribution:</b> [WHAT YOU HAVE BUILT SO FAR]</p>
+   <div class="row" data-project="interntrack"></div>
+  </article>
+  <article class="card">
+   <h3>[PROJECT 1 NAME]</h3>
+   <p><b>Problem:</b> [PROBLEM IT SOLVES]</p>
+   <p>[DESCRIPTION]</p>
+   <ul class="tags"><li>[TECH STACK]</li></ul>
+   <p><br><b>My contribution:</b> [YOUR CONTRIBUTION]</p>
+   <div class="row" data-project="one"></div>
+  </article>
+  <article class="card">
+   <h3>[PROJECT 2 NAME]</h3>
+   <p><b>Problem:</b> [PROBLEM IT SOLVES]</p>
+   <p>[DESCRIPTION]</p>
+   <ul class="tags"><li>[TECH STACK]</li></ul>
+   <p><br><b>My contribution:</b> [YOUR CONTRIBUTION]</p>
+   <div class="row" data-project="two"></div>
+  </article>
+ </div>
+</section>
+
+<section id="certificates" class="reveal">
+ <h2>Certifications and achievements</h2>
+ <div class="card muted">Certificates and achievements will be added here as I earn them.</div>
+</section>
+
+<section id="journey" class="reveal">
+ <h2>Learning journey</h2>
+ <div class="grid">
+  <div class="card"><h3>Foundations</h3><p>Cloud service models (IaaS, PaaS, SaaS), deployment models, Linux administration, Git and GitHub.</p></div>
+  <div class="card"><h3>Application development</h3><p>Responsive frontends, Node.js and Express.js REST APIs, MySQL design and connectivity.</p></div>
+  <div class="card"><h3>Delivery and operations</h3><p>AWS services, Docker and Compose, Jenkins CI/CD, SonarQube, Terraform, Ansible, Kubernetes basics, Prometheus and Grafana.</p></div>
+ </div>
+</section>
+
+<section id="contact" class="reveal">
+ <h2>Let’s connect</h2>
+ <p>I am open to learning opportunities and conversations about cloud and DevOps.</p>
+ <p>Email: <a href="mailto:rohanbote4698@gmail.com">rohanbote4698@gmail.com</a><br>Phone: <a href="tel:+917776057908">+91 77760 57908</a></p>
+ <div class="row"><a class="btn fill" href="mailto:rohanbote4698@gmail.com?subject=Opportunity%20for%20Rohan">Email me</a></div>
+</section>
+</main>
+
+<footer>
+ <p>© <span id="year">2026</span> Rohan Sunil Bote</p>
+ <p><a href="https://github.com/rohanbote2-oss" target="_blank" rel="noopener">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/rohan-bote-3381a237b" target="_blank" rel="noopener">LinkedIn</a></p>
+</footer>
+<button class="ib" id="top" aria-label="Back to top">↑</button>
+
+<script>
+// EDIT: add your resume file name and project links. Empty values stay hidden.
+const RESUME = "";                       // e.g. "Rohan_Bote_Resume.pdf"
+const LINKS = {                          // { code: "https://...", demo: "https://..." }
+  interntrack: { code: "", demo: "" },
+  one:         { code: "", demo: "" },
+  two:         { code: "", demo: "" }
+};
+// EDIT: remove anything you have not practised.
+const SKILLS = {
+  "Programming": ["JavaScript"],
+  "Frontend": ["HTML", "CSS", "JavaScript"],
+  "Backend": ["Node.js", "Express.js"],
+  "Database": ["MySQL"],
+  "Cloud": ["AWS EC2", "S3", "IAM", "VPC", "RDS"],
+  "DevOps": ["Git", "GitHub", "Docker", "Jenkins", "Terraform", "Ansible", "Kubernetes basics"],
+  "Monitoring": ["CloudWatch", "Prometheus", "Grafana"],
+  "Operating systems and tools": ["Linux", "SonarQube"]
+};
+
+const $ = id => document.getElementById(id);
+const root = document.documentElement;
+
+$("skillGrid").innerHTML = Object.entries(SKILLS).map(([name, list]) =>
+  <div class="card"><h3>${name}</h3><ul class="tags">${list.map(s => `<li>${s}</li>).join("")}</ul></div>`).join("");
+
+document.querySelectorAll("[data-project]").forEach(box => {
+  const link = LINKS[box.dataset.project];
+  const make = (url, label) => url ? <a class="btn" href="${url}" target="_blank" rel="noopener">${label}</a> : "";
+  box.innerHTML = make(link.code, "View code") + make(link.demo, "Live demo") || '<span class="muted">Links coming soon</span>';
+});
+
+if (RESUME) { $("resume").href = RESUME; $("resume").hidden = false; }
+
+// Theme (remembered when the browser allows it)
+try { if (localStorage.theme === "light") root.classList.add("light"); } catch (e) {}
+$("theme").onclick = () => {
+  const light = root.classList.toggle("light");
+  try { localStorage.theme = light ? "light" : "dark"; } catch (e) {}
+};
+
+// Mobile menu
+const setMenu = open => {
+  $("nav").classList.toggle("open", open);
+  $("menu").setAttribute("aria-expanded", open);
+};
+$("menu").onclick = () => setMenu(!$("nav").classList.contains("open"));
+$("nav").onclick = () => setMenu(false);
+
+// Scroll reveal
+if ("IntersectionObserver" in window) {
+  root.classList.add("js");
+  const seen = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) e.target.classList.add("show");
+  }), { rootMargin: "0px 0px -40px 0px" });
+  document.querySelectorAll(".reveal").forEach(s => seen.observe(s));
+}
+
+// Active nav link and back-to-top button
+const sections = [...document.querySelectorAll("section")];
+const onScroll = () => {
+  const atEnd = innerHeight + scrollY >= document.body.scrollHeight - 5;
+  const current = atEnd ? sections.at(-1) : sections.filter(s => s.getBoundingClientRect().top < 120).pop();
+  document.querySelectorAll("nav a").forEach(a =>
+    a.classList.toggle("on", !!current && a.hash === "#" + current.id));
+  $("top").style.display = scrollY > 500 ? "block" : "none";
+};
+addEventListener("scroll", onScroll);
+onScroll();
+$("top").onclick = () => scrollTo({ top: 0, behavior: "smooth" });
+$("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
